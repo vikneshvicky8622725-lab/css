@@ -1,0 +1,38 @@
+/* Style first line and first letter of paragraphs */
+.main-section p::first-line {
+  font-weight: bold;
+}
+
+.main-section p::first-letter {
+  color: red;
+  font-size: 1.5em;
+}
+
+/* Adjacent sibling selector to style second h3 */
+.heading-container h3 + h3 {
+  color: green;
+}
+
+/* First link in the list red using child and descendant selectors */
+.link-list ul li:first-child a {
+  color: red;
+}
+
+/* Anchor pseudo-classes */
+a:link {
+  color: blue;
+}
+
+a:visited {
+  color: purple;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Example of descendant selector */
+.main-section h2 {
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}

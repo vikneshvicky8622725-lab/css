@@ -1,0 +1,24 @@
+.outer-container {
+    margin: 30px 20px;
+  border: 10px solid #333;         /* Large outer border */
+  padding: 20px;                   /* Space between outer and middle */
+  background-color: #ded1d1;
+  width: fit-content;
+}
+
+.middle-border {
+  border: 6px solid #666;          /* Medium middle border */
+  padding: 15px;                   /* Space between middle and inner */
+  background-color: #fff;
+}
+
+.inner-box {
+  border: 2px solid #999;          /* Small inner border */
+  padding: 10px;
+  background-color: #e0e0e0;
+}
+body{
+    justify-content: center;
+
+
+}
